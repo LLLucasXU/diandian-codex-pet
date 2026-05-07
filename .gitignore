@@ -1,0 +1,4 @@
+hatch-runs/
+*.zip
+.DS_Store
+Thumbs.db
